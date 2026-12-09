@@ -1,0 +1,29 @@
+{
+  "pluginList": [
+    "eryuanren/obsidian-llm-wiki",
+    "mtymek/opencode-obsidian"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "eryuanren/obsidian-llm-wiki",
+      "version": "latest"
+    },
+    {
+      "repo": "mtymek/opencode-obsidian",
+      "version": "latest"
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "globalTokenName": "",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false
+}
