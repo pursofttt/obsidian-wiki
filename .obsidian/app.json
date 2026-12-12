@@ -3,5 +3,6 @@
   "newFileFolderPath": "wiki",
   "attachmentFolderPath": "raw/assets",
   "useMarkdownLinks": false,
-  "newLinkFormat": "shortest"
+  "newLinkFormat": "shortest",
+  "promptDelete": false
 }
