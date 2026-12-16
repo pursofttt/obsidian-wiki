@@ -1,24 +1,10 @@
 # Wiki Index
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-11-28*
 
 ## Entities
 
-- [[API Endpoint]]
-	- [[CR-001-C2]]
-	- [[CR-002-C4]]
-- [[Admin Authentication]]
-	- [[CR-002-C3]]
-- [[Admin Panel]]
-	- [[CR-002-C1]]
-	- [[CR-002-C6]]
-- [[Application Configuration]]
-	- [[CR-002-C2]]
-	- [[CR-002-C5]]
-- [[Product Catalog]]
-	- [[CR-001-C1]]
-- [[Product Catalog UI]]
-	- [[CR-001-C3]]
+*No entities yet - add your first source to begin*
 
 ## Concepts
 
@@ -26,8 +12,7 @@
 
 ## Sources
 
-- [[CR-001-server-side-search-and-filtering]]
-- [[CR-002-enforce-admin-authorization]]
+*No sources yet - place files in `raw/` to begin*
 
 ## Synthesis
 
@@ -35,4 +20,4 @@
 
 ---
 
-**Stats**: 6 entities | 0 concepts | 2 sources | 0 synthesis pages
+**Stats**: 0 entities | 0 concepts | 0 sources | 0 synthesis pages
